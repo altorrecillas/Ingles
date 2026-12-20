@@ -1,0 +1,75 @@
+{
+  "name": "English Express · Aprende inglés viajando en tren",
+  "short_name": "English Express",
+  "description": "Los sonidos del inglés de Londres a Edimburgo y, después, inglés de nivel A1 a B2 por Gran Bretaña, Irlanda, Estados Unidos y Canadá. Hecho para hispanohablantes.",
+  "id": "./",
+  "start_url": "./index.html#/viaje",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B1E3F",
+  "theme_color": "#0B1E3F",
+  "lang": "es",
+  "categories": [
+    "education",
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192-maskable.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Reto del día",
+      "url": "./index.html#/reto",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Pronunciador",
+      "url": "./index.html#/pronunciador",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Inglés para CRAs",
+      "url": "./index.html#/central/guion",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

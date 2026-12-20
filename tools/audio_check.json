@@ -1,0 +1,56 @@
+{
+ "i_haven-t_got_a_car": {
+  "clase": "phrase",
+  "oido": "haven't got a car.",
+  "texto": "I haven't got a car.",
+  "voz": "m"
+ },
+ "mp_aa_4a_1": {
+  "clase": "pair",
+  "oido": "to come.",
+  "texto": "come",
+  "voz": "p1"
+ },
+ "mp_ou_0a_2": {
+  "clase": "pair",
+  "oido": "It's on.",
+  "texto": "saw",
+  "voz": "p2"
+ },
+ "mp_shch_1b_1": {
+  "clase": "pair",
+  "oido": "Good job.",
+  "texto": "chop",
+  "voz": "p1"
+ },
+ "mp_tht_1b_2": {
+  "clase": "pair",
+  "oido": "It's in.",
+  "texto": "tin",
+  "voz": "p2"
+ },
+ "oh_seven_double_five": {
+  "clase": "phrase",
+  "oido": "07.55",
+  "texto": "oh seven double five",
+  "voz": "m"
+ },
+ "since": {
+  "clase": "word",
+  "oido": "As in...",
+  "texto": "since",
+  "voz": "m"
+ },
+ "sore_throat": {
+  "clase": "word",
+  "oido": "Zorthraut",
+  "texto": "sore throat",
+  "voz": "m"
+ },
+ "street": {
+  "clase": "word",
+  "oido": "STRAIGHT",
+  "texto": "street",
+  "voz": "m"
+ }
+}

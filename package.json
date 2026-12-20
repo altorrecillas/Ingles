@@ -1,0 +1,6 @@
+{
+  "name": "english-express",
+  "private": true,
+  "type": "module",
+  "description": "Juego para aprender inglés (de los sonidos al B2) para hispanohablantes. Sin compilación: sirve la carpeta por HTTP."
+}
